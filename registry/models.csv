@@ -1,0 +1,14 @@
+model,checkpoint,revision,license,access,repository_size_gb,disposition
+TherA,https://huggingface.co/donkeymouse/TherA,f06978ac1f99b167ecfa6d0b8a67a397fa7a6ce8,MIT card and upstream dependencies,Public,13.85,Base scheduler inspected; Night checkpoint subset requested
+ThermalGen-B/2,https://huggingface.co/xjh19972/ThermalGen-B-2,8df3bbd9e396a4667202b850414711195f2634d5,MIT,Public,1.39,CPU pretrained baseline; MSRS training overlap
+SD VAE EMA,https://huggingface.co/stabilityai/sd-vae-ft-ema,f04b2c4b98319346dad8c65879f680b1997b204a,MIT card,Public,0.67,ThermalGen RGB VAE dependency
+SmolVLM-256M-Instruct,https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct,d039ab0d4b9311b617e8ffec1d06c8464364aeb3,Apache-2.0,Public,3.54,301 MB safetensors CPU pilot
+SmolVLM-500M-Instruct,https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct,753c1752602b5e739af7a7fa6947a635051897a3,Apache-2.0,Public,6.90,364 MB safetensors CPU pilot
+Florence-2-base-ft,https://huggingface.co/microsoft/Florence-2-base-ft,f6c1a25888ffc1d945ee8a1a77ac833c7303d46e,MIT,Public,0.93,Original tokenizer incompatible with native implementation
+Florence-2-base-ft native repack,https://huggingface.co/florence-community/Florence-2-base-ft,0b03b6f15a4a211370fb204aee4e7dd48887ea37,MIT,Public,0.47,Task-token objects and captions
+LLaVA-1.5-7B,https://huggingface.co/llava-hf/llava-1.5-7b-hf,b234b804b114d9e37bb655e11cbbb5f5e971b7a9,Llama 2,Public,14.13,Deferred under CPU/download budget; cached TherA palette is a separate fixed control
+Qwen3-VL-2B-Instruct,https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct,89644892e4d85e24eaac8bacfd4f463576704203,Apache-2.0,Public,4.27,Metadata checked; CPU shortlist favors smaller checkpoints
+FLUX.1-Depth-dev,https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev,2bac885524b51f94bb794a31d9fba21d4c64e409,FLUX dev terms,Gated,67.82,Blocked and over download budget
+Depth Anything V2 Small,https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf,5426e4f0f36572d16453bbda7a8389317b1bef99,Apache-2.0,Public,0.10,Estimated relative inverse depth only; training overlap unknown
+Qwen3.5-0.8B,https://huggingface.co/Qwen/Qwen3.5-0.8B,2fc06364715b967f1860aea9cf38778875588b17,Apache-2.0,Public,1.77,2026-02 vision candidate; metadata checked; additional Transformers compatibility work
+FLUX.2-klein-4B,https://huggingface.co/black-forest-labs/FLUX.2-klein-4B,e7b7dc27f91deacad38e78976d1f2b499d76a294,Apache-2.0,Public,23.77,General editing; no verified thermal accuracy or depth adapter for this variant

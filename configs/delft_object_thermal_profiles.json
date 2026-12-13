@@ -1,0 +1,27 @@
+{
+  "sunset_local": "18:00",
+  "hours_after_sunset": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "initial_half_range_k": 3.0,
+  "weather": {
+    "clear_calm": [0.0, 1.0, 0.1],
+    "warmer_air": [5.0, 1.0, 0.1],
+    "higher_wind": [0.0, 6.0, 0.1],
+    "cloudier": [0.0, 1.0, 0.9],
+    "warm_cloudy_windy": [5.0, 6.0, 0.9]
+  },
+  "object_overrides": {
+    "/World/City/Vehicle0": {
+      "state_assumption": "Parked and cooled at sunset",
+      "initial_k": 289.0
+    },
+    "/World/City/Vehicle1": {
+      "state_assumption": "Recently parked warm vehicle with engine off",
+      "initial_k": 310.0
+    },
+    "/World/City/Lamp0": {
+      "state_assumption": "Lamp power off from sunset",
+      "initial_k": 289.0,
+      "heat_w_m2": 0.0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Research sprint conclusions
+
+- **22.1** Use a visible-geometry and material-prior renderer as the reproducible digital-twin baseline. It delivered aligned RGB, depth, normals, IDs, pose and relative thermal output. The direct proxy achieved .0112 MAE on a procedural target sharing its physics assumptions. The learned RGB-only flow achieved .0906. This result is specific to the procedural scene family. [Survey and simulator](22_1_survey.md)
+- **22.2** The frozen comparison uses 37 night MSRS, 47 LLVIP and 40 SegFly clean test pairs. The manifest and dataset cards track provenance, duplicates and alignment. Real aerial transfer and thermal calibration need scene-diverse aerial pairs with original sensor values, verified registration and exposure metadata. [Data report](22_2_data.md)
+- **22.3 A** Use ThermalGen and the physical proxy as baselines where their inputs match. The simple night model improved MSRS PSNR while suppressing hot regions. Small LLVIP adaptation improved global tone and produced misleading high hot recall from nearly full-frame activation. Keep both spatial and occupancy metrics, and compare on held-out sensors and sites. [Night and transfer](22_3_A.md)
+- **22.3 B** Use verified masks or region detection to condition models that first pass an oracle sensitivity check. Florence task-token regions grounded better than captions, while thermal results tracked the shuffled control. Both SmolVLM checkpoints missed the strict JSON contract. [Structured conditioning](22_3_B.md)
+- **22.3 C/D** Semantic and physical priors improved synthetic conditional flow. RGB-derived relative depth gave negligible gains on real data. Exact pose reprojection reduced synthetic flicker with worse heat-change response. On eight real clips, optical flow smoothing reduced flicker with negligible change in frame error. [Geometry and temporal experiments](22_3_C.md)
+
+The handoff is an array-and-metadata interface in [src/handoff.py](../src/handoff.py). Camera pose, co-registered range and IDs, material and temperature priors, and environment are explicit. The output is normalized radiance-derived intensity with provenance. 22.4 remains downstream.
+
+[Reproduction guide](REPRODUCE.md) · [Status and blockers](STATUS.md)
